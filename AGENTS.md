@@ -4,7 +4,7 @@ Guidance for human and AI contributors working in this repository.
 
 ## 1. Purpose
 
-Paperclip is a control plane for AI-agent companies.
+Koru Agent (a fork of [Paperclip](https://github.com/paperclipai/paperclip)) is a control plane for AI-agent companies.
 The current implementation target is V1 and is defined in `doc/SPEC-implementation.md`.
 
 ## 2. Read This First
@@ -147,9 +147,9 @@ A change is done when all are true:
 3. Contracts are synced across db/shared/server/ui
 4. Docs updated when behavior or commands change
 
-## 11. Fork-Specific: HenkDz/paperclip
+## 11. Fork-Specific: Koru Agent (barryharris-tkp/Koru_Agent)
 
-This is a fork of `paperclipai/paperclip` with QoL patches and an **external-only** Hermes adapter story on branch `feat/externalize-hermes-adapter` ([tree](https://github.com/HenkDz/paperclip/tree/feat/externalize-hermes-adapter)).
+This is a branded fork of `paperclipai/paperclip` maintained by The Koru Project. Internal code, environment variables, and package names remain unchanged from upstream to ensure clean merges. User-facing branding (README, UI titles, startup banner) has been updated to reflect the Koru Agent identity.
 
 ### Branch Strategy
 
