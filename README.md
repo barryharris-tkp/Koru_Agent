@@ -1,10 +1,7 @@
-<p align="center">
-  <img src="doc/assets/header.png" alt="Koru Agent — AI Orchestration" width="720" />
-</p>
+# Koru Agent
 
 <p align="center">
   <a href="#quickstart"><strong>Quickstart</strong></a> &middot;
-  <a href="https://paperclip.ing/docs"><strong>Docs</strong></a> &middot;
   <a href="https://github.com/barryharris-tkp/Koru_Agent"><strong>GitHub</strong></a> &middot;
   <a href="https://discord.gg/m4HZY7xNG3"><strong>Discord</strong></a>
 </p>
@@ -12,18 +9,11 @@
 <p align="center">
   <a href="https://github.com/barryharris-tkp/Koru_Agent/blob/master/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT License" /></a>
   <a href="https://github.com/barryharris-tkp/Koru_Agent/stargazers"><img src="https://img.shields.io/github/stars/barryharris-tkp/Koru_Agent?style=flat" alt="Stars" /></a>
-  <a href="https://discord.gg/m4HZY7xNG3"><img src="https://img.shields.io/discord/000000000?label=discord" alt="Discord" /></a>
 </p>
 
 <p align="center">
   <em>A <a href="https://github.com/paperclipai/paperclip">Paperclip</a> fork, rebranded and maintained by <a href="https://github.com/barryharris-tkp">The Koru Project</a></em>
 </p>
-
-<br/>
-
-<div align="center">
-  <video src="https://github.com/user-attachments/assets/773bdfb2-6d1e-4e30-8c5f-3487d5b70c8f" width="600" controls></video>
-</div>
 
 <br/>
 
